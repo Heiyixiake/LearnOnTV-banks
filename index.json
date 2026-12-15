@@ -3,43 +3,233 @@
   "name": "LearnOnTV 题库",
   "banks": [
     {
-      "name": "100以内加减法",
+      "name": "一年级数学",
       "subject": "数学",
-      "level": "小学",
+      "level": "一年级",
+      "count": 45,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "20 以内加减法、100 以内数的认识、认识图形与钟表、简单应用题。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/math-grade1.json"
+    },
+    {
+      "name": "二年级数学",
+      "subject": "数学",
+      "level": "二年级",
+      "count": 45,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "表内乘法与除法、100 以内加减法、长度单位、角与时间、简单应用题。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/math-grade2.json"
+    },
+    {
+      "name": "三年级数学",
+      "subject": "数学",
+      "level": "三年级",
+      "count": 45,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "多位数乘一位数、除法、分数初步、周长与面积、时间与质量单位。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/math-grade3.json"
+    },
+    {
+      "name": "四年级数学",
+      "subject": "数学",
+      "level": "四年级",
+      "count": 45,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "大数的认识、三位数乘两位数、两位数除法、四则混合运算、角与面积单位。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/math-grade4.json"
+    },
+    {
+      "name": "五年级数学",
+      "subject": "数学",
+      "level": "五年级",
+      "count": 45,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "小数乘除法、简易方程、多边形面积、因数与倍数、分数与质数。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/math-grade5.json"
+    },
+    {
+      "name": "六年级数学",
+      "subject": "数学",
+      "level": "六年级",
+      "count": 45,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "分数乘除法、比和比例、百分数、圆与圆柱圆锥、负数。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/math-grade6.json"
+    },
+    {
+      "name": "一年级语文",
+      "subject": "语文",
+      "level": "一年级",
       "count": 30,
       "author": "LearnOnTV",
       "license": "CC BY 4.0",
-      "description": "100 以内加减法口算，难度循序渐进。",
-      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/math-100.json"
+      "description": "拼音、笔画笔顺、量词、反义词、必背古诗与古诗作者。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/chinese-grade1.json"
     },
     {
-      "name": "英语基础（单词 + 语法）",
-      "subject": "英语",
-      "level": "小学",
-      "count": 10,
-      "author": "LearnOnTV",
-      "license": "CC BY 4.0",
-      "description": "基础单词与简单语法练习。",
-      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/english-basic.json"
-    },
-    {
-      "name": "唐诗300首（节选）",
+      "name": "二年级语文",
       "subject": "语文",
-      "level": "小学",
-      "count": 10,
+      "level": "二年级",
+      "count": 30,
       "author": "LearnOnTV",
       "license": "CC BY 4.0",
-      "description": "常见唐诗名句接句练习。",
-      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/poems-tang.json"
+      "description": "古诗接句与作者、多音字、量词、近反义词、拟人修辞与文学常识。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/chinese-grade2.json"
     },
     {
-      "name": "开放题型示例",
+      "name": "三年级语文",
+      "subject": "语文",
+      "level": "三年级",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "古诗名句与作者、修辞手法、文学常识、词语与人物描写。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/chinese-grade3.json"
+    },
+    {
+      "name": "四年级语文",
+      "subject": "语文",
+      "level": "四年级",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "古诗名句与作者、神话故事、修辞与病句、文学常识。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/chinese-grade4.json"
+    },
+    {
+      "name": "五年级语文",
+      "subject": "语文",
+      "level": "五年级",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "古典诗词、四大名著与文学常识、说明方法、爱国诗句。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/chinese-grade5.json"
+    },
+    {
+      "name": "六年级语文",
+      "subject": "语文",
+      "level": "六年级",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "古诗词名句、文学名著与作者、成语与修辞、病句修改。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/chinese-grade6.json"
+    },
+    {
+      "name": "一年级英语",
+      "subject": "英语",
+      "level": "一年级",
+      "count": 20,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "26 个字母、颜色、动物、数字与问候用语启蒙。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/english-grade1.json"
+    },
+    {
+      "name": "二年级英语",
+      "subject": "英语",
+      "level": "二年级",
+      "count": 20,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "常见单词、数字、家庭成员、身体与简单日常用语。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/english-grade2.json"
+    },
+    {
+      "name": "三年级英语",
+      "subject": "英语",
+      "level": "三年级",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "基础单词、be 动词、人称代词、单复数与简单问候。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/english-grade3.json"
+    },
+    {
+      "name": "四年级英语",
+      "subject": "英语",
+      "level": "四年级",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "时间、天气、衣物、食物、介词与现在进行时。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/english-grade4.json"
+    },
+    {
+      "name": "五年级英语",
+      "subject": "英语",
+      "level": "五年级",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "星期月份、学科爱好、there be、情态动词与一般现在时。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/english-grade5.json"
+    },
+    {
+      "name": "六年级英语",
+      "subject": "英语",
+      "level": "六年级",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "一般过去时与将来时、比较级、序数词、交通问路与职业。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/english-grade6.json"
+    },
+    {
+      "name": "三年级科学",
+      "subject": "科学",
+      "level": "三年级",
+      "count": 15,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "水与空气、植物动物、天气、磁铁与测量。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/science-grade3.json"
+    },
+    {
+      "name": "四年级科学",
+      "subject": "科学",
+      "level": "四年级",
+      "count": 15,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "声音、电路、食物营养、呼吸消化、岩石土壤与力。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/science-grade4.json"
+    },
+    {
+      "name": "五年级科学",
+      "subject": "科学",
+      "level": "五年级",
+      "count": 15,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "光、热、地球运动、食物链、简单机械与沉浮。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/science-grade5.json"
+    },
+    {
+      "name": "六年级科学",
+      "subject": "科学",
+      "level": "六年级",
+      "count": 15,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "能量、简单机械、太阳系与宇宙、物质变化与人体。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/science-grade6.json"
+    },
+    {
+      "name": "综合·开放题型示例",
       "subject": "综合",
       "level": "小学",
       "count": 24,
       "author": "LearnOnTV",
       "license": "CC BY 4.0",
-      "description": "单选、多选、判断、填空与主观题示例。",
+      "description": "单选、多选、判断、填空与主观题示例，适合体验各种题型。",
       "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/open-play.json"
     }
   ]
