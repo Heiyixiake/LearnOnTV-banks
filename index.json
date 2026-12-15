@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "name": "LearnOnTV 题库",
+  "banks": [
+    {
+      "name": "100以内加减法",
+      "subject": "数学",
+      "level": "小学",
+      "count": 30,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "100 以内加减法口算，难度循序渐进。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/math-100.json"
+    },
+    {
+      "name": "英语基础（单词 + 语法）",
+      "subject": "英语",
+      "level": "小学",
+      "count": 10,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "基础单词与简单语法练习。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/english-basic.json"
+    },
+    {
+      "name": "唐诗300首（节选）",
+      "subject": "语文",
+      "level": "小学",
+      "count": 10,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "常见唐诗名句接句练习。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/poems-tang.json"
+    },
+    {
+      "name": "开放题型示例",
+      "subject": "综合",
+      "level": "小学",
+      "count": 24,
+      "author": "LearnOnTV",
+      "license": "CC BY 4.0",
+      "description": "单选、多选、判断、填空与主观题示例。",
+      "url": "https://cdn.jsdelivr.net/gh/Heiyixiake/LearnOnTV-banks@main/banks/open-play.json"
+    }
+  ]
+}
